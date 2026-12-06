@@ -1,13 +1,13 @@
 <h1 align="center">Hi 👋, I'm Jonah</h1>
-<h3 align="center">a computer science grad from Northeastern; research assistant for MIT Transit Lab.</h3>
+<h3 align="center">Public transportation researcher</h3>
 
 - 💻 I'm currently working on **full stack development and data analysis** for the [MIT Transit Lab.](https://www.transitlab.mit.edu/)
 
 - 💯 I've previously worked on **web development and in-house tools for the MTA.**
 
-- 📚 I'm currently learning **Vue, Docker, and any challenges thrown my way.**
+- 📚 I'm currently learning **Design, HCI, and any challenges thrown my way.**
 
-- 🚇 Ask me about **React, Pandas, and anything transit related!**
+- 🚇 Ask me about **Anything transit related!**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
